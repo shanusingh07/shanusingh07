@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Shanu Jaat</h1>
+<h1 align="center">Hi 👋, I'm Shanu </h1>
 <h3 align="center">🚀 Aspiring Gen AI Engineer | 🤖 AI Agent Builder | ⚡ Automation Developer</h3>
 
 <p align="center">
@@ -70,6 +70,8 @@
 - ⚡ Backend Development using FastAPI
 - 🔗 Automation Systems
 - 🧩 Real-world problem solving using AI
+- - 🐍 Currently learning **Python libraries (NumPy, Pandas, Matplotlib)**
+- 🤖 Exploring **Machine Learning concepts and models**
 
 ---
 
